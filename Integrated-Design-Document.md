@@ -1,4 +1,4 @@
-# Tiny Forest (Working title)
+# Mushroom Forest (Working title)
 
 **Developer:** Kye Barrett Stuart
 <div align=left>
@@ -34,5 +34,5 @@
 ## Mission Statement
 
 ## High Concept
-
+_Mushroom Forest_ is a 2D metroidvania styled single player game. 
 ## Themes
