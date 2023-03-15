@@ -34,5 +34,5 @@
 ## Mission Statement
 
 ## High Concept
-_Mushroom Forest_ is a 2D metroidvania styled single player game. 
+_Game Title_ is a 2D metroidvania styled single player game. 
 ## Themes
