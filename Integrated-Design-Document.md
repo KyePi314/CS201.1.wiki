@@ -34,5 +34,5 @@
 ## Mission Statement
 
 ## High Concept
-_Game Title_ is a 2D metroidvania styled single player game. 
+_Game Title_ is a 2D Metroidvania styled single player game with some platformer influences.
 ## Themes
