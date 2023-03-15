@@ -12,7 +12,7 @@
 # Table of Contents
 1. Cover Page
    - Table of Contents
-2. Executive Summary
+2. [Executive Summary](https://github.com/KyePi314/CS201.1/wiki/Executive-Summary#our-mission-statement)
    - Mission Statement
    - High Concept
    - Unique Selling Points
