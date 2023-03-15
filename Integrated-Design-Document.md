@@ -11,7 +11,7 @@
 
 1. Cover page
    - Table of Contents
-2. [Executive Summary](https://github.com/KyePi314/CS201.1/wiki/Integrated-Design-Document/_edit#executive-summary)
+2. Executive Summary
    - Mission Statement
    - High Concept
    - Themes
