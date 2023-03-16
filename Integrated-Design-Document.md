@@ -86,3 +86,7 @@ Using a Kaban Methodology, with light use of the Extreme Programming framework t
 
 ## Target Audience:
 Mushroom Forest is targeted for an audience of teenagers and adults alike, with an official target playing audience being anyone from age 7 up, but the vast majority of the proposed target audience ages being from around 13 and 40. This initial range of ages was determined by researching the target audiences of games with similar themes, styles or gameplay mechanics. 
+
+# References and Sources
+
+1. [Survey of the demographic of Metroidvania games](https://docs.google.com/forms/d/1ygHEnK5yw997T9t2h8GVBdhufngSz4e0EN7sYr9jFyc/viewanalytics) posted by [u/Sirradez](https://www.reddit.com/user/Sirradez/)
