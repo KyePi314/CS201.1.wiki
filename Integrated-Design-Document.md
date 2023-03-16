@@ -58,3 +58,28 @@ Leaving behind the clearing they once called home, the player instantly find the
 
 
 # Project Parameters
+### Constraints
+* **Project duration:** 10/03/2023 - 26/03/2023
+* **Alpha due:** 23/04/2023
+* **Engine:** Unity
+
+* **Target Platforms Minimum Requirements:** 
+    - OS: Windows 7 or greater
+    - Memory: 4 GB RAM
+    - CPU: Intel Pentium 4 2.00GHz
+    - Graphics: Graphics card with DX10 (shader model 4.0) capabilities.
+    - DirectX: Version 10
+    - Storage:
+
+* **Primary Programming Language:** C# with Unity
+
+* **Team Size:** One person working on design through to programming
+
+* **Project Methodology:** 
+Using a Kaban Methodology, with light use of the Extreme Programming framework to ensure the project is delivered on the deadlines set out in advance while also laying tasks out in a way which makes it easier to keep track of what needs to be done and what has been done.
+
+* **Budget:** $
+
+* **Software Supported:**
+
+## Target Audience:
