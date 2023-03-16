@@ -1,4 +1,4 @@
-# Game Title
+# Mushroom Forest (working title)
 
 **Developer:** Kye Barrett Stuart
 <div align=left>
@@ -85,3 +85,4 @@ Using a Kaban Methodology, with light use of the Extreme Programming framework t
 * **Software Supported:**
 
 ## Target Audience:
+Mushroom Forest is targeted for an audience of teenagers and adults alike, with an official target playing audience being anyone from age 7 up, but the vast majority of the proposed target audience ages being from around 13 and 40. This initial range of ages was determined by researching the target audiences of games with similar themes, styles or gameplay mechanics. 
