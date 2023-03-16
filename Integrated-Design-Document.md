@@ -17,14 +17,17 @@
    - Themes
    - Selling Points
 3. Project Parameters
-4. Gameplay Overview
+4. Target Audience
+5. Gameplay Overview
    - Core Functionality and Mechanics
    - List of Features
-5. UI
+6. Inspiration
+7. UI
    - UI Overview
    - Initial concept ideas
    - UI Diagrams in Lo-Fi
-6. Final Thoughts
+8. Final Thoughts
+9. References and Sources
 
 ---
 
@@ -85,8 +88,14 @@ Using a Kaban Methodology, with light use of the Extreme Programming framework t
 * **Software Supported:**
 
 ## Target Audience:
-Mushroom Forest is targeted for an audience of teenagers and adults alike, with an official target playing audience being anyone from age 7 up, but the vast majority of the proposed target audience ages being from around 13 and 40. This initial range of ages was determined by researching the target audiences of games with similar themes, styles or gameplay mechanics. 
+With the popularity of Metroidvania games rapidly rising once more in recent years (see the below google trends graph showing the rise in searches for it), and the popular gameplay mechanics it brings with it with side scrolling, platformer levels and a large, interconnected map etc., make it an ever popular game for players of all ages. 
+Therefore, Mushroom Forest is targeted for an audience of teenagers and adults alike, with an official target playing audience being anyone from age 7 up, but the vast majority of the proposed target audience ages being from around 13 and 40. This initial range of ages was determined by researching the target audiences of games with similar themes, styles or gameplay mechanics. 
+Developers, such as James Petruzzi, of [Chasm](http://www.chasmgame.com/) developer Discord Games, describe this genre's gameplay mechanics in the article 'The undying allure of the Metroidvania' as, quote;
+> "I think the core mechanics are timeless: exploration, character improvement, platforming, and combat."
+
+Our target audience would be located anywhere in the world, with the game, following the style of gameplay that makes this genre what it is, targeting anyone who enjoys as 2D platformer experience that follows an explorative, story-driven adventure with a variety of characters and enemies and collectables to find and use to unlock new areas. 
 
 # References and Sources
 
 1. [Survey of the demographic of Metroidvania games](https://docs.google.com/forms/d/1ygHEnK5yw997T9t2h8GVBdhufngSz4e0EN7sYr9jFyc/viewanalytics) posted by [u/Sirradez](https://www.reddit.com/user/Sirradez/)
+2. [The undying allure of the Metroidvania](https://www.gamedeveloper.com/design/the-undying-allure-of-the-metroidvania)
