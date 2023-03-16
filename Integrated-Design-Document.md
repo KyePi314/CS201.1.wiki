@@ -41,3 +41,20 @@ Unwilling to listen to or believe the crazy stories being told by the people tha
 Leaving behind the clearing they once called home, the player instantly find the forest they had dreamed of being lush and green was, in fact, dull and lifeless. The villagers had been truthful, it had been invaded and corrupted by this new evil. Filled with a new determination to save the forest so they can find their new home, the player's character must defeat the enemies that command each level and collect the broken shards scattered around that represent the forest's spark. Only through gathering all the sparks and defeating the leader of these invaders can the forest finally return to its former beauty.
 
 ## Themes 
+
+* Nature
+  - The woods provide a home to so many creatures, and in our game interactions with various NPC's show how the corruption is affecting their lives. This shows just how important the forest is and fuels our character's mission to save the forest.
+* Finding oneself
+  - The player's character is intent on setting out into the wider world to find themselves and forge out a brighter future for themselves. This is what sets the game in motion, encouraging the character's motive for taking on the mission of defeating the enemies and saving the forest. The character is determined that they can make something more out of their future than what their elder's had set for them. Breaking free of a rigid life that has been a constant cycle for generations. 
+* Power
+  - The outsiders have invaded the forest with the intention of using its natural resource's for their own personal gain with the goals of wealth and power. This yearning for power makes the outsiders an unrelenting force.
+* Found Family
+  - In order to take on the power driven outsiders, the player's character must team up with other characters who each offer specific helpful abilities or aid in the character's plight. The character learns who they can trust and form close bonds with these characters who become an important part in the player character's life.
+
+## Unique Selling Points
+
+
+***
+
+
+# Project Parameters
