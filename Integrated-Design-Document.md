@@ -54,6 +54,8 @@ Leaving behind the clearing they once called home, the player instantly find the
 ## Unique Selling Points
 
 
+
+
 ***
 
 
@@ -69,7 +71,7 @@ Leaving behind the clearing they once called home, the player instantly find the
     - CPU: Intel Pentium 4 2.00GHz
     - Graphics: Graphics card with DX10 (shader model 4.0) capabilities.
     - DirectX: Version 10
-    - Storage:
+    - Storage: 500 MB
 
 * **Primary Programming Language:** C# with Unity
 
