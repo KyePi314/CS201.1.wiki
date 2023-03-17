@@ -116,7 +116,6 @@ Mushroom Forest is a Metroidvania game, but by bringing in some themes found in 
 
 **Gameplay mechanics**
 
-
 Taking the more common gameplay mechanics from other Metroidvania games, such as [Hollow Knight](https://store.steampowered.com/app/367520/Hollow_Knight/) and the upcoming game [Heart Forth](https://store.steampowered.com/app/347460/Heart_Forth_Alicia/), Mushroom Forest will be a game that follows a single, large interconnected level/map with the various 'rooms' throughout this map featuring the well known platformer styled gameplay. 
 Developers, such as James Petruzzi, of [Chasm](http://www.chasmgame.com/) developer Discord Games, describe this genre's gameplay mechanics in the article 'The undying allure of the Metroidvania' as, quote;
 > "I think the core mechanics are timeless: exploration, character improvement, platforming, and combat." 
@@ -127,11 +126,11 @@ The game will, as mentioned before, follow the overarching mission of defeating 
 The game's progression will begin in the initial clearing, NPC's here will give information that kick off the overarching mission. The player can then set out into the larger map, which is of course made up of many interconnecting sections or 'rooms' (please note that in the alpha release only a few rooms will be available to explore).
 
 In order to beat the main mission of the game, the player must defeat enemies in different sections and collect the scattered shards of the forest's 'spark' in order to return the forest to it's former beauty.
-With every shard collected, the enemies will increase in difficulty ever so slightly, but you can also buy abilities with the in game perk points that increase by 5 with every shard collected and have a chance to drop from defeated enemies, and with a 100% chance to drop from an enemy if its the last enemy in the section the player is currently in. 
+With every shard collected, the enemies will increase in difficulty ever so slightly, but you can also buy abilities with the in game perk points that increase by 5 with every shard collected and have a chance to drop from defeated enemies, and with a 100% chance to drop from an enemy if its the last enemy in the section the player is currently in. Killed enemies also have a chance to drop 1-5 gold. 
  
-**Rules of the game mechanics**
+**Functionality of the game mechanics**
 
-Movement: The player will run by default, and can jump. A double jump may be unlocked through the ability system, unlocking new previously unreachable areas. The player can use their jump to jump on top of enemies heads and kill some enemies through this method. Other enemies will only be stunned by this, leaving them opening to be attacked by the player using a weapon. 
+The player will run by default, and can jump. A double jump may be unlocked through the ability system, unlocking new previously unreachable areas. The player can use their jump to jump on top of enemies heads and kill some enemies through this method. Other enemies will only be stunned by this, leaving them open to be attacked by the player using a weapon. The player can be moved left and right using the 'A' and 'D' keys. The 'Space' key is used to jump. 
 
 There is a basic Experience system, killing enemies and finding shards adds to this and the player's health and stamina grows with each level up. 
 
@@ -140,6 +139,18 @@ Each enemy starts at a baseline level that scales up along with the player's, en
 Certain NPC's will offer tips to help the player navigate the world. Talking to the NPC's will trigger them to say these tips.
 Other NPC's will offer weapons or side quests, these dialogue options are also triggered by talking to the NPC.
 
+Upon completing a particular side quest, the player can go back to the NPC that issued it and they will grant the player gold which can then be used to buy potions and weapons. 
+
+**Rules**
+
+There is no solid you lose situation in Mushroom Forest, as it does not have linear levels that are separate from each other and instead have just the one interconnect level.
+There are save points, if the user is killed before reaching the next save point in the map, they will be transported to the last save point that they have used. 
+
+In order for the player to 'win' the game, the player must collect all the shards scattered around the map in all the different sections, and defeating the boss fight at the end of the game. 
+In order to be able to do this, however, the user must defeat the enemies scattered across the map and gain the needed experience levels in order to get their health up enough to take on the final boss. If the player does not have a high enough level the boss will be too difficult and they may not be able to complete the fight.
+
+Should the player be killed, they will lose any experience points they gained in the section they were killed in, if they had gained any, and be sent back to their last save location. 
+
 **The Game's story flow and settings**
 
 In the alpha release you could expect the following gameplay story flow:
@@ -147,6 +158,15 @@ In the alpha release you could expect the following gameplay story flow:
 You, the player, start off in the initial section of the map, the clearing that the player's character has spent their entire life in. In this section will be a couple of NPC's your character can talk to (with more being added in future releases as the game expands). This is where the storyline begins. 
 
 
+**Features**
+Below is a list of features intended to be completed and released with the alpha release. 
+
+| Feature        | Description   | 
+| -------------  |:------------- | 
+| Feature One    |  |
+| Feature Two    |  |
+| Feature Two    |  |
+ 
 
 
 # References and Sources
