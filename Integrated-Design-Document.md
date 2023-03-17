@@ -114,19 +114,33 @@ Mushroom Forest is a Metroidvania game, but by bringing in some themes found in 
 
 ## Core functionality and Mechanics
 
-**Gameplay**
+**Gameplay mechanics**
+
+
 Taking the more common gameplay mechanics from other Metroidvania games, such as [Hollow Knight](https://store.steampowered.com/app/367520/Hollow_Knight/) and the upcoming game [Heart Forth](https://store.steampowered.com/app/347460/Heart_Forth_Alicia/), Mushroom Forest will be a game that follows a single, large interconnected level/map with the various 'rooms' throughout this map featuring the well known platformer styled gameplay. 
 Developers, such as James Petruzzi, of [Chasm](http://www.chasmgame.com/) developer Discord Games, describe this genre's gameplay mechanics in the article 'The undying allure of the Metroidvania' as, quote;
 > "I think the core mechanics are timeless: exploration, character improvement, platforming, and combat." 
 
 Mushroom forest will strive to take these mechanics and use the unlimited potential of their possibilities to construct a world of its own. With each section of the large, interconnected map having its own enemies, NPC's and setting that fits that particular section. The game will feature the oh so familiar side-scrolling mechanic, collectables which can be used to aid the player on their quest and side objectives set out by NPC's in the world around you. 
 
-The alpha release will be released as a form of Demo for the larger game, as time constraints do not allow for a fully fledged version of Mushroom Forest. However, the initial release plans to include as much of the different aspects of the intended final game's functionality and game so to give beta players to get a true feel for what the final game will have to give them and all future players. 
+The game will, as mentioned before, follow the overarching mission of defeating and stopping the invaders from destroying the forest. In addition to this there will be a handful of optional side quests given by NPC's that the player will have the option of taking on. 
+The game's progression will begin in the initial clearing, NPC's here will give information that kick off the overarching mission. The player can then set out into the larger map, which is of course made up of many interconnecting sections or 'rooms' (please note that in the alpha release only a few rooms will be available to explore).
 
+In order to beat the main mission of the game, the player must defeat enemies in different sections and collect the scattered shards of the forest's 'spark' in order to return the forest to it's former beauty.
+With every shard collected, the enemies will increase in difficulty ever so slightly, but you can also buy abilities with the in game perk points that increase by 5 with every shard collected and have a chance to drop from defeated enemies, and with a 100% chance to drop from an enemy if its the last enemy in the section the player is currently in. 
+ 
+**Rules of the game mechanics**
 
+Movement: The player will run by default, and can jump. A double jump may be unlocked through the ability system, unlocking new previously unreachable areas. The player can use their jump to jump on top of enemies heads and kill some enemies through this method. Other enemies will only be stunned by this, leaving them opening to be attacked by the player using a weapon. 
 
+There is a basic Experience system, killing enemies and finding shards adds to this and the player's health and stamina grows with each level up. 
 
+Each enemy starts at a baseline level that scales up along with the player's, ensuring that the player is always matched in skill when it comes to the combat system. This experience scaling system will be simple, and only serves as a way of ensuring that the player stays engaged and does not find the game's combat system too easy or too hard. 
 
+Certain NPC's will offer tips to help the player navigate the world. Talking to the NPC's will trigger them to say these tips.
+Other NPC's will offer weapons or side quests, these dialogue options are also triggered by talking to the NPC.
+
+**The Game's story flow and settings**
 
 In the alpha release you could expect the following gameplay story flow:
 
