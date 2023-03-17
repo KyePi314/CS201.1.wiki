@@ -159,13 +159,15 @@ You, the player, start off in the initial section of the map, the clearing that 
 
 
 **Features**
+
 Below is a list of features intended to be completed and released with the alpha release. 
 
 | Feature        | Description   | 
 | -------------  |:------------- | 
-| Feature One    |  |
-| Feature Two    |  |
-| Feature Two    |  |
+| Feature 1      |  |
+| Feature 2      |  |
+| Feature 3      |  |
+| Feature 4      |  |
  
 
 
