@@ -164,11 +164,14 @@ Below is a list of features intended to be completed and released with the alpha
 
 | Feature        | Description   | 
 | -------------  |:------------- | 
-| Feature 1      |  |
-| Feature 2      |  |
-| Feature 3      |  |
-| Feature 4      |  |
- 
+| Movement | A basic but essential feature. The player can run left and right to navigate the map (as it is a 2D game) and can jump using the 'space' key, which allows them to jump over obstacles, over or onto enemies and navigate the various gaps and platforms within the environment. |
+| An Ability and stats system | The character will have different abilities they can acquire as they progress through the game, including some essential ones that allow the player to reach new areas in the map. Initial abilities that will be in the first release of this feature will be the double jump, gliding and a special attack. On the other side of this feature, stats control how much health the player has. |
+| The enemy system | The enemy feature will handle how many enemies spawn in a certain room, which type of enemy spawns (in the first release there will be 5 different enemies), their level and how they can be killed by the player |
+| Combat | The combat feature includes how the player kills enemies, whether is by jumping on their heads or having to use weapons, how enemies attack the player and how much experience and/or gold dead enemies drop. |
+| Weapons | The player can acquire new weapons at any point either by using gold to buy them from specific NPC's or, if they are lucky, by finding them in breakable objects throughout the world. |
+| Save Points | The player can find various save points around the world, these will be used to save the player's current data and acts as a checkpoint for if they die, by respawning the player at the last save point they used |
+| Inventory | This game will at first support a rudimentary inventory system that holds the weapon slot for the current weapon your player is using, plus space for any extras. It also holds any potions or such that the player is currently holding onto. |  
+| Forest 'spark' shards | This feature controls the current stage of the game that the player is in, the more shards collects means the closer the player is to fighting the final boss. This feature will also control the lighting in the game, with the forest around them getting slightly brighter with every one collected. Some shards will require the double jump ability to collect, or to battle your way against stronger than usual enemies, potentially 'mini boss fights'. |
 
 
 # References and Sources
