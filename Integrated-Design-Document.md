@@ -88,7 +88,7 @@ Leaving behind the clearing they once called home, the player instantly find the
 * **Team Size:** One person working on design through to programming
 
 * **Project Methodology:** 
-Using a Kaban Methodology, with light use of the Extreme Programming framework to ensure the project is delivered on the deadlines set out in advance while also laying tasks out in a way which makes it easier to keep track of what needs to be done and what has been done.
+Using a Kaban Methodology, within an agile framework to ensure the project is delivered on the deadlines set out in advance while also laying tasks out in a way which makes it easier to keep track of what needs to be done and what has been done.
 
 * **Budget:** $
 
