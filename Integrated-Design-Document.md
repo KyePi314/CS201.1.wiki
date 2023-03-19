@@ -74,7 +74,7 @@ Leaving behind the clearing they once called home, the player instantly find the
 * **Project duration:** 10/03/2023 - 26/03/2023
 * **Alpha due:** 23/04/2023
 * **Engine:** Unity
-
+* **Planned timeline of development:** [Timeline linked here](https://app.asana.com/0/1204061941534019/timeline)
 * **Target Platforms Minimum Requirements:** 
     - OS: Windows 7 or greater
     - Memory: 4 GB RAM
