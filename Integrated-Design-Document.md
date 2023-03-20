@@ -21,13 +21,12 @@
 5. Gameplay Overview
    - Core Functionality and Mechanics
    - List of Features
-6. Inspiration
-7. UI
+6. UI
    - UI Overview
    - Initial concept ideas
    - UI Diagrams in Lo-Fi
-8. Final Thoughts
-9. References and Sources
+7. Final Thoughts
+8. References and Sources
 
 ---
 
@@ -171,6 +170,92 @@ Below is a list of features intended to be completed and released with the alpha
 | Save Points | The player can find various save points around the world, these will be used to save the player's current data and acts as a checkpoint for if they die, by respawning the player at the last save point they used |
 | Inventory | This game will at first support a rudimentary inventory system that holds the weapon slot for the current weapon your player is using, plus space for any extras. It also holds any potions or such that the player is currently holding onto. |  
 | Forest 'spark' shards | This feature controls the current stage of the game that the player is in, the more shards collects means the closer the player is to fighting the final boss. This feature will also control the lighting in the game, with the forest around them getting slightly brighter with every one collected. Some shards will require the double jump ability to collect, or to battle your way against stronger than usual enemies, potentially 'mini boss fights'. |
+
+
+***
+
+# UI
+
+## Inspiration
+
+In order to begin designing the first concept UI ideas, I looked at other games within the same genre or play style in order to get an idea of how these games were generally laid out. The games in particular that I used as inspiration and references were Hollow Knight, Heart Forth, and Notia.  
+
+I wanted to use UI elements that would make sense with the gameplay and its mechanics. I ended up deciding to use a combination of Non-Diegetic and Diegetic UI design in the end. UI elements such as the stat meter and collected Shards counter would count as non-diegetic, because while they do affect the game, they are not a part of the playable environment they provide the player with the information they need about said game environment. However, some elements I plan to include in the game would count towards more diegetic in design and thought. A potential map feature that the player would add to as they explored the world, the inventory system etc. would all come under the diegetic umbrella. I am hoping to balance out non-diegetic and diegetic features in order to produce an enjoyable gameplay experience. 
+
+Initially I wanted a more minimalist style to the UI, but when I began to really think about what kind of game I wanted this game to be, I thought about why I wanted to make a platformer in the first place. To me, platform games are a nostalgic and special kind of game to me, having grown up playing these kind of games, some of my favourites being games from the Mario franchise, Sonic the Hedgehog and more recently games such as Hollow Knight and Notia. So, I've decided to try and embody these games in my own, by choosing a more 'retro' pixelated art style, a UI that fits the theme that these nostalgic games follow and just generally trying to create a game that, for me, brings back the platformer game style in a generation of AAA games that seem to have taken over the industry, not to say I don't love playing them because I do, but for this project my main inspiration is nostalgia. 
+
+<div align=left>
+
+![image](https://user-images.githubusercontent.com/106054184/226483437-50520bf2-d2bf-4a5a-9d32-ea0a5c2fb674.png)
+
+**Notia**
+
+<img src="https://user-images.githubusercontent.com/106054184/226483511-37be23f6-5b24-4fbc-99f6-2a6ce5d2303a.png" width="800">
+
+
+**Hollow Knight**
+</div>
+
+With my design ideas and inspirations in mind, I plan to have the title of the game in large text, taking up the upper middle portion of the screen. This is following a similar trend as seen in the game images above, where the title takes up a large portion of the title screen. The background of my title screen will display a scene from the game, likely either the starting area or the forest background.
+
+<div align=left>
+
+<img src="https://user-images.githubusercontent.com/106054184/226485263-78b468dd-d6bc-4b90-beab-f5f093b90739.png" width="800">
+
+**Notia**
+
+</div>
+
+A lot of my inspiration for the in game screens admittedly came from Notia, I felt that the simple inventory bar and stat meter fit my game well, and I based the design of my UI components largely off this, while adapting them to fit my game better. The shards collected component will be a new addition to this simple UI overlay but a necessary one that I have positioned in a way that should hopefully not detract from the gameplay.
+
+<div align=left>
+
+<img src="https://user-images.githubusercontent.com/106054184/226486735-cc4a0df3-3940-4476-96bc-55464b9bf262.png" width="800">
+
+**Notia**
+
+</div>
+
+While permadeath isn't going to be a feature in this game, but rather it will use a save point system similar to Hollow knight's, the idea of having a stats screen is a definite goal in the future of this game. 
+
+![image](https://user-images.githubusercontent.com/106054184/226486934-9573502a-b39c-4c5c-9d82-9d59598f1282.png)
+
+
+## UI Diagrams
+
+[Link to Figma Board](https://www.figma.com/file/XAkbYwGAV6d6EV1kG5z3nT/Version1.0.0.0?node-id=0%3A1&t=R6pcSiiD68RE8Z95-1)
+
+<div align=left>
+
+**Title Screen** 
+
+<img src="https://user-images.githubusercontent.com/106054184/226470714-f4005b4e-213c-46e6-a3a7-8ae3afe62e7d.png" height="450" width="800">
+
+**Options Screen**
+
+<img src="https://user-images.githubusercontent.com/106054184/226471200-8f4377b0-6632-4a02-a694-39d7a45abb81.png" height="450" width="800">
+
+**Video Options**
+
+<img src="https://user-images.githubusercontent.com/106054184/226471447-37d92153-c1ae-4da4-9a42-86d71ca752a5.png" height="450" width="800">
+
+**Audio Options**
+
+<img src="https://user-images.githubusercontent.com/106054184/226471465-c28feaa2-dd32-42bb-8eba-d2d7f0910635.png" height="450" width="800">
+
+**Player screen**
+
+<img src="https://user-images.githubusercontent.com/106054184/226471381-743e6f7a-029a-446a-a4a7-0c7b76f4aca1.png" height="450" width="800">
+
+**Death Screen**
+
+<img src="https://user-images.githubusercontent.com/106054184/226471562-4b2fb0fa-f677-4fe3-96c4-9b8a2d167e55.png" height="450" width="800">
+
+**Paused Screen**
+
+<img src="https://user-images.githubusercontent.com/106054184/226471695-2d67efcf-edfb-4eeb-88a1-17aff0f8b2fa.png" height="450" width="800">
+</div>
+
 
 
 # References and Sources
