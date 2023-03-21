@@ -83,7 +83,10 @@ Some features that I'm most excited to introduce into the game would include:
 * **Project duration:** 10/03/2023 - 26/03/2023
 * **Alpha due:** 23/04/2023
 * **Engine:** Unity
-* **Planned timeline of development:** [Link to timeline here](https://app.asana.com/0/1204061941534019/1204061941534019)
+* **Planned timeline of development:** 
+
+![image](https://user-images.githubusercontent.com/106054184/226503774-c81f545a-86c3-4fdb-978c-c9949c1de021.png)
+
 * **Target Platforms Minimum Requirements:** 
     - OS: Windows 7 or greater
     - Memory: 4 GB RAM
