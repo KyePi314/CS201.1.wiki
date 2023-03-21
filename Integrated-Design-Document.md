@@ -256,6 +256,14 @@ While permadeath isn't going to be a feature in this game, but rather it will us
 <img src="https://user-images.githubusercontent.com/106054184/226471695-2d67efcf-edfb-4eeb-88a1-17aff0f8b2fa.png" height="450" width="800">
 </div>
 
+**Sprite Concept Art**
+
+<div align=left>
+
+<img src="https://user-images.githubusercontent.com/106054184/226496427-6aec32c5-876b-4f79-8191-ab2b31ec1bbc.png" height="400">
+
+</div>
+
 
 
 # References and Sources
