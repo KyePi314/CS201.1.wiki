@@ -37,6 +37,7 @@
 Mushroom Forest aims to fall into the Metroidvania genre, a genre which I personally love, especially with the recent boom of indie games in it over the past few years. I loved the endless possibilities this genre held, while still staying true to the classic platformer style which has embodied so many games from my childhood. 
 When first brainstorming the initial concepts and bare ideas for this game, I knew I wanted to incorporate a subject that is important to me and use themes from that to base my game around.
 So I ended up basing this game around the environment and its importance, with the undertones of this game being a nod towards humans and our invasion into the natural ecosystems of our world, such as forests. 
+ 
 
 ## Mission Statement
 _To make a thoughtful game that tells a story of the importance of living for yourself and the world around you, through platform-styled levels and a fun quest full of defeating enemies and meeting new friends and companions._
@@ -62,7 +63,15 @@ Leaving behind the clearing they once called home, the player instantly find the
 
 ## Unique Selling Points
 
+Mushroom forest is set in a world of Mushroom folks and speaking critters, leaving open the possibility of implementing a magic system at some point in the near future. This game allows you to interact with different NPC's and talking critters across the map, as well as being able to chose one of three playable characters at the start to have as your character throughout the game. 
 
+Some features that I'm most excited to introduce into the game would include: 
+
+* The enemy system: I'm excited to creature a series of enemies for the player to go up against, and plan on making this feature flexible to adding more enemies in future iterations of this title.
+
+* XP System: This feature is especially exciting as it gives the potential for adding in ways of using this XP system rather than simply levelling up, such as choosing which stats to improve with each level up. For now, however, it is still a rather exciting feature as it allows the enemies to scale up in level with the player, ensuring the combat doesn't grow too easy or go stale.
+
+* The side-quests feature: Interacting with certain NPC's or critter's will give you the option of taking on a side quest, such as killing a certain number of one type of enemy. 
 
 
 ***
@@ -170,6 +179,8 @@ Below is a list of features intended to be completed and released with the alpha
 | Save Points | The player can find various save points around the world, these will be used to save the player's current data and acts as a checkpoint for if they die, by respawning the player at the last save point they used |
 | Inventory | This game will at first support a rudimentary inventory system that holds the weapon slot for the current weapon your player is using, plus space for any extras. It also holds any potions or such that the player is currently holding onto. |  
 | Forest 'spark' shards | This feature controls the current stage of the game that the player is in, the more shards collects means the closer the player is to fighting the final boss. This feature will also control the lighting in the game, with the forest around them getting slightly brighter with every one collected. Some shards will require the double jump ability to collect, or to battle your way against stronger than usual enemies, potentially 'mini boss fights'. |
+| Quests | The player has the main overarching mission of saving the forest, but with the quests feature the player can also pick up optional side quests from certain NPC's that will offer rewards that may help the player greatly, such as gold, health potions and EXP. |
+
 
 
 ***
