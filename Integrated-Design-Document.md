@@ -83,7 +83,12 @@ Some features that I'm most excited to introduce into the game would include:
 * **Project duration:** 10/03/2023 - 26/03/2023
 * **Alpha due:** 23/04/2023
 * **Engine:** Unity
-* **Planned timeline of development:** [Link to timeline and planning of features](https://trello.com/invite/b/U9AQWX1J/ATTI3b30f04c253bd3bc694365d0d040540e5C3343E3/2011)
+* **Planned timeline of development:** [Feature's planning link](https://trello.com/invite/b/U9AQWX1J/ATTI3b30f04c253bd3bc694365d0d040540e5C3343E3/2011)
+
+Overview of planned timeline:
+
+![image](https://user-images.githubusercontent.com/106054184/226506612-6b69fdab-38a6-41fa-8fa1-c4d8511a87d9.png)
+
 
 * **Target Platforms Minimum Requirements:** 
     - OS: Windows 7 or greater
