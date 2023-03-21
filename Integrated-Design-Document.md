@@ -83,7 +83,7 @@ Some features that I'm most excited to introduce into the game would include:
 * **Project duration:** 10/03/2023 - 26/03/2023
 * **Alpha due:** 23/04/2023
 * **Engine:** Unity
-* **Planned timeline of development:** [Link to timeline here](https://app.asana.com/0/1204061941534019/1204061941534019)(https://github.com/KyePi314/CS201.1/files/11024369/Mushroom_Forest_Alpha_Release.csv)
+* **Planned timeline of development:** [Link to timeline here](https://app.asana.com/0/1204061941534019/1204061941534019)
 * **Target Platforms Minimum Requirements:** 
     - OS: Windows 7 or greater
     - Memory: 4 GB RAM
