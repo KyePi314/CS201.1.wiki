@@ -71,7 +71,8 @@ Some features that I'm most excited to introduce into the game would include:
 
 * XP System: This feature is especially exciting as it gives the potential for adding in ways of using this XP system rather than simply levelling up, such as choosing which stats to improve with each level up. For now, however, it is still a rather exciting feature as it allows the enemies to scale up in level with the player, ensuring the combat doesn't grow too easy or go stale.
 
-* The side-quests feature: Interacting with certain NPC's or critter's will give you the option of taking on a side quest, such as killing a certain number of one type of enemy. 
+* The side-quests feature: Interacting with certain NPC's or critter's will give you the option of taking on a side quest, such as killing a certain number of one type of enemy. While not uncommon in Metroidvania games, this feature is not always found in them either. 
+
 
 
 ***
@@ -82,7 +83,7 @@ Some features that I'm most excited to introduce into the game would include:
 * **Project duration:** 10/03/2023 - 26/03/2023
 * **Alpha due:** 23/04/2023
 * **Engine:** Unity
-* **Planned timeline of development:** [Timeline linked here](https://app.asana.com/0/1204061941534019/timeline)
+* **Planned timeline of development:** [Mushroom_Forest_Alpha_Release.csv](https://github.com/KyePi314/CS201.1/files/11024369/Mushroom_Forest_Alpha_Release.csv)
 * **Target Platforms Minimum Requirements:** 
     - OS: Windows 7 or greater
     - Memory: 4 GB RAM
