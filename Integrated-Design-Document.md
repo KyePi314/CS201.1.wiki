@@ -73,7 +73,7 @@ Some features that I'm most excited to introduce into the game would include:
 
 * The side-quests feature: Interacting with certain NPC's or critter's will give you the option of taking on a side quest, such as killing a certain number of one type of enemy. While not uncommon in Metroidvania games, this feature is not always found in them either. 
 
-
+* Finally, this game will offer the potions and weapons system, giving the player various helpful potions to find around the world that will help them when taking on foes, and various weapons which, in later iterations, will also support an upgrade system.
 
 ***
 
@@ -107,7 +107,7 @@ Using a Kaban Methodology, within an agile framework to ensure the project is de
 
 * **Budget:** $
 
-* **Software Supported:**
+* **Software Supported:** Built using Unity, with assets being taken either from the assets store via unity, or made using Krita. This application will have support initially on windows platforms, with potential to adapt to other platforms in the future.
 
 ## Target Audience:
 With the popularity of Metroidvania games rapidly rising once more in recent years, and the popular gameplay mechanics it brings with the side scrolling, platformer levels and a large, interconnected map etc., make it an ever popular genre for players of all ages. 
