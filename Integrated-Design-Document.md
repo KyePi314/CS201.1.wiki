@@ -65,15 +65,14 @@ Leaving behind the clearing they once called home, the player instantly find the
 
 Mushroom forest is set in a world of Mushroom folks and speaking critters, leaving open the possibility of implementing a magic system at some point in the near future. This game allows you to interact with different NPC's and talking critters across the map, as well as being able to chose one of three playable characters at the start to have as your character throughout the game. 
 
-Some features that I'm most excited to introduce into the game would include: 
+Some features that I'm most excited to introduce into the game's alpha release would include: 
 
-* The enemy system: I'm excited to creature a series of enemies for the player to go up against, and plan on making this feature flexible to adding more enemies in future iterations of this title.
 
-* XP System: This feature is especially exciting as it gives the potential for adding in ways of using this XP system rather than simply levelling up, such as choosing which stats to improve with each level up. For now, however, it is still a rather exciting feature as it allows the enemies to scale up in level with the player, ensuring the combat doesn't grow too easy or go stale.
+* EXP and enemy systems: This feature is especially exciting as it gives the potential for adding in ways of using this XP system rather than simply levelling up, such as choosing which stats to improve with each level up. For now, however, it is still a rather exciting feature as it allows the enemies to scale up in level with the player, ensuring the combat doesn't grow too easy or go stale. Meanwhile I would keep the enemies system flexible to adding more new and unique enemies with each release. Ranging from 'easy' to fight ones to mini boss fight level enemies. 
 
 * The side-quests feature: Interacting with certain NPC's or critter's will give you the option of taking on a side quest, such as killing a certain number of one type of enemy. While not uncommon in Metroidvania games, this feature is not always found in them either. 
 
-* Finally, this game will offer the potions and weapons system, giving the player various helpful potions to find around the world that will help them when taking on foes, and various weapons which, in later iterations, will also support an upgrade system.
+* Finally, this game will offer the potions and weapons system, giving the player various helpful potions to find around the world that will help them when taking on foes, and various weapons which, in later iterations, will also support an upgrade system. Some enemies will require the player to have a weapon in order to kill them, so if the player has not yet acquired 
 
 ***
 
@@ -103,7 +102,7 @@ Overview of planned timeline:
 * **Team Size:** One person working on design through to programming
 
 * **Project Methodology:** 
-Using a Kaban Methodology, within an agile framework to ensure the project is delivered on the deadlines set out in advance while also laying tasks out in a way which makes it easier to keep track of what needs to be done and what has been done.
+Using a Kaban Methodology, within an agile framework to ensure the project is delivered on the deadlines set out in advance while also laying tasks out in a way which makes it easier to keep track of what needs to be done and what has been done. Each time a new feature is being developed, it will go through the process of planning out the finer details, writing the code, testing the code and then, if needed have any bugs worked out before it is officially added to the game.
 
 * **Budget:** $
 
@@ -282,6 +281,7 @@ While permadeath isn't going to be a feature in this game, but rather it will us
 
 </div>
 
+# Conclusion
 
 
 # References and Sources
