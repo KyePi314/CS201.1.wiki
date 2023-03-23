@@ -281,6 +281,24 @@ While permadeath isn't going to be a feature in this game, but rather it will us
 
 </div>
 
+**Colour Palette**
+
+Along with the initial concept UI designs, I have also put together some basic colour palettes for various aspects in the game.
+
+<div align=left>
+
+**The character design:**
+
+<img src="https://user-images.githubusercontent.com/106054184/227370982-91b66e45-743b-45ce-a66e-8d3aa870f46e.jpeg" height="500">
+
+**Potential background colour palettes:**
+
+<img src="https://user-images.githubusercontent.com/106054184/227371038-373dc614-cfea-4874-981d-9cefd6afa6b0.jpeg" height="500">
+
+<img src="https://user-images.githubusercontent.com/106054184/227371045-160471a0-d1db-41b6-965d-f2bad5755201.jpeg" height="500">
+
+</div>
+
 # Conclusion
 
 
