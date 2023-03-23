@@ -25,8 +25,7 @@
    - UI Overview
    - Initial concept ideas
    - UI Diagrams in Lo-Fi
-7. Final Thoughts
-8. References and Sources
+7. References and Sources
 
 ---
 
@@ -298,8 +297,6 @@ Along with the initial concept UI designs, I have also put together some basic c
 <img src="https://user-images.githubusercontent.com/106054184/227371045-160471a0-d1db-41b6-965d-f2bad5755201.jpeg" height="500">
 
 </div>
-
-# Conclusion
 
 
 # References and Sources
