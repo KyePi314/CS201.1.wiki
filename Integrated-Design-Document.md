@@ -106,7 +106,7 @@ Overview of planned timeline:
 * **Project Methodology:** 
 Using a Kaban Methodology, within an agile framework to ensure the project is delivered on the deadlines set out in advance while also laying tasks out in a way which makes it easier to keep track of what needs to be done and what has been done. Each time a new feature is being developed, it will go through the process of planning out the finer details, writing the code, testing the code and then, if needed have any bugs worked out before it is officially added to the game.
 
-* **Budget:** $
+* **Budget:** $150
 
 * **Software Supported:** Built using Unity, with assets being taken either from the assets store via unity, or made using Krita. This application will have support initially on windows platforms, with potential to adapt to other platforms in the future.
 
