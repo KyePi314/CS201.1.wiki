@@ -207,7 +207,7 @@ Initially I wanted a more minimalist style to the UI, but when I began to really
 
 ![image](https://user-images.githubusercontent.com/106054184/226483437-50520bf2-d2bf-4a5a-9d32-ea0a5c2fb674.png)
 
-**Notia**
+**Noita**
 
 <img src="https://user-images.githubusercontent.com/106054184/226483511-37be23f6-5b24-4fbc-99f6-2a6ce5d2303a.png" width="800">
 
@@ -221,7 +221,7 @@ With my design ideas and inspirations in mind, I plan to have the title of the g
 
 <img src="https://user-images.githubusercontent.com/106054184/226485263-78b468dd-d6bc-4b90-beab-f5f093b90739.png" width="800">
 
-**Notia**
+**Noita**
 
 </div>
 
@@ -231,7 +231,7 @@ A lot of my inspiration for the in game screens admittedly came from Notia, I fe
 
 <img src="https://user-images.githubusercontent.com/106054184/226486735-cc4a0df3-3940-4476-96bc-55464b9bf262.png" width="800">
 
-**Notia**
+**Noita**
 
 </div>
 
