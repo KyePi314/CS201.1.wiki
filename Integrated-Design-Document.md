@@ -2,7 +2,8 @@
 
 **Developer:** Kye Barrett Stuart
 <div align=left>
-<img src="https://user-images.githubusercontent.com/106054184/225180234-10f180e3-d6b8-408e-bf0a-1e4da4080310.jpg"  height="500" width="800">
+<img src="https://user-images.githubusercontent.com/106054184/227665541-874a20ba-ddfa-4679-9d21-af34db904d48.png"  height="500" width="800">
+*Cover Image: [Justin Middendorp](https://dribbble.com/jusmid)
 </div>
 
 ---
