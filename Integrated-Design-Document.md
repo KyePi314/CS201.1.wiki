@@ -35,6 +35,7 @@
 
 # Executive Summary
 
+
 ## Overview
 Mushroom Forest aims to fall into the Metroidvania genre, a genre which I personally love, especially with the recent boom of indie games in it over the past few years. I loved the endless possibilities this genre held, while still staying true to the classic platformer style which has embodied so many games from my childhood. 
 When first brainstorming the initial concepts and bare ideas for this game, I knew I wanted to incorporate a subject that is important to me and use themes from that to base my game around.
